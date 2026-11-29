@@ -136,7 +136,7 @@ header.site {
 
 .hero-blob {
   position: absolute;
-  inset: -20% -10% auto -10%;
+  inset: -20% 0 auto 0;
   height: 640px;
   z-index: -1;
   background:
