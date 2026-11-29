@@ -113,6 +113,20 @@ header.site {
 
 .hero {
   padding: 64px 0 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-blob {
+  position: absolute;
+  inset: -20% -10% auto -10%;
+  height: 640px;
+  z-index: -1;
+  background:
+    radial-gradient(420px 320px at 12% 20%, rgba(23, 132, 85, 0.14), transparent 70%),
+    radial-gradient(380px 300px at 85% 10%, rgba(236, 138, 33, 0.10), transparent 70%),
+    radial-gradient(500px 360px at 55% 55%, rgba(23, 132, 85, 0.07), transparent 70%);
+  filter: blur(10px);
 }
 
 .hero-grid {
@@ -204,6 +218,18 @@ h1 .accent { color: var(--accent); }
 }
 
 .widget-frame .body { padding: 26px; }
+
+.widget-frame img { width: 100%; display: block; }
+
+.feature-copy .eyebrow-tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
 
 .product-row {
   display: flex;
