@@ -219,7 +219,7 @@ h1 .accent { color: var(--accent); }
 
 .widget-frame .body { padding: 26px; }
 
-.widget-frame img { width: 100%; display: block; }
+.widget-frame img { width: 100%; height: auto; display: block; }
 
 .feature-copy .eyebrow-tag {
   display: inline-block;
