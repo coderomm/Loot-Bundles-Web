@@ -5,6 +5,9 @@
   <title>Loot. Bundle deals for Shopify</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Quantity breaks, Build a Box and free gift unlocks, rendered natively in your theme and discounted through Shopify's own checkout." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital,wght@0,400;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/style.css" />
 </head>
 <body>
@@ -20,7 +23,7 @@
         <a href="#how-it-works">How it works</a>
         <a href="/privacy/">Privacy</a>
       </nav>
-      <a class="btn btn-ghost" href="mailto:sanlithstudio@gmail.com">Contact</a>
+      <a class="btn btn-nav" href="mailto:sanlithstudio@gmail.com">Contact</a>
     </div>
   </header>
 
@@ -158,6 +161,35 @@
             <p>No shopper names, emails or addresses are stored. Mandatory GDPR webhooks are handled from day one.</p>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="section-head" style="text-align: center; margin-left: auto; margin-right: auto;">
+        <span class="eyebrow" style="justify-content: center;">FAQs</span>
+        <h2>Questions merchants actually ask</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Does Loot slow down my store?<span class="plus"></span></summary>
+          <p>The storefront widget is a small theme app extension script, and the Build a Box page lazy loads its own bundle only when a shopper is on it. Nothing loads on pages that don't use Loot.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do I need to edit my theme code?<span class="plus"></span></summary>
+          <p>No. Turn on the app embed from the theme editor once, and every deal you publish shows up automatically. There's nothing to paste into Liquid files.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What happens to my data if I uninstall?<span class="plus"></span></summary>
+          <p>Your deals, campaigns and order statistics are deleted shortly after uninstall. Loot never stored shopper personal data in the first place, see the <a href="/privacy/">privacy policy</a> for details.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How does pricing work?<span class="plus"></span></summary>
+          <p>Loot uses Shopify's own App Pricing, billed through your Shopify invoice. You can change or cancel your plan from the app at any time, no separate billing portal.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Will the discount show correctly at checkout, on POS too?<span class="plus"></span></summary>
+          <p>Yes. Pricing runs through a Shopify Function, the same discount engine Shopify checkout itself uses, so totals match on web, the Shop app and POS.</p>
+        </details>
       </div>
     </section>
 
