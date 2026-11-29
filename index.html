@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <title>Loot — Bundle deals for Shopify</title>
+  <title>Loot. Bundle deals for Shopify</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Quantity breaks, Build a Box, and free-gift automation — rendered natively in your theme, discounted through Shopify's own checkout." />
+  <meta name="description" content="Quantity breaks, Build a Box and free gift unlocks, rendered natively in your theme and discounted through Shopify's own checkout." />
   <link rel="stylesheet" href="/style.css" />
 </head>
 <body>
@@ -32,28 +32,68 @@
 
   <main>
     <section class="hero wrap">
-      <span class="eyebrow"><span class="dot"></span>Built for Shopify, the native way</span>
-      <h1>Turn one-time purchases into bigger carts</h1>
-      <p class="lede">Loot adds quantity-break bundles, Build a Box, and automatic gift rewards directly to your product pages — discounted through Shopify's own checkout, on every sales channel.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="mailto:sanlithstudio@gmail.com">Get in touch</a>
-        <a class="btn btn-ghost" href="#features">See how it works</a>
-      </div>
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">
+            <span class="badge">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3L20 7.5V16.5L12 21L4 16.5V7.5L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            Bundle deals for Shopify
+          </span>
+          <h1>Turn one time orders into <span class="accent">bigger carts</span></h1>
+          <p class="lede">Quantity breaks, Build a Box and free gift unlocks show right on the product page. No theme code. Discounts apply automatically at checkout.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:sanlithstudio@gmail.com">Get in touch</a>
+            <a class="btn btn-ghost" href="#features">See how it works</a>
+          </div>
+          <div class="trust-line">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Built on Shopify's own Discount Functions, so totals match at checkout on every channel.
+          </div>
+        </div>
 
-      <div class="preview">
-        <div class="preview-head"><span></span><span></span><span></span></div>
-        <div class="preview-body">
-          <div class="product-row">
-            <div class="product-thumb"></div>
-            <div class="product-info">
-              <h3>Everyday Tote — Canvas</h3>
-              <div class="price">$28.00</div>
-              <div class="bk-bars">
-                <div class="bk-bar"><span class="label">Buy 1</span><span>$28.00</span></div>
-                <div class="bk-bar is-selected"><span class="label">Buy 2</span><span class="save">Save 10%</span></div>
-                <div class="bk-bar"><span class="label">Buy 3</span><span class="save">Save 18%</span></div>
+        <div class="widget-frame">
+          <div class="dots"><span></span><span></span><span></span></div>
+          <div class="body">
+            <div class="product-row">
+              <div class="product-thumb"></div>
+              <div class="product-info">
+                <h3>The Collection Snowboard</h3>
+                <div class="price">$749.95</div>
               </div>
-              <button class="atc" type="button">Add to cart</button>
+            </div>
+            <div class="bk-divider">BUNDLE &amp; SAVE</div>
+            <div class="bk-bars">
+              <div class="bk-bar-tier">
+                <div class="radio"></div>
+                <div class="tier-name">Buy 1</div>
+                <div class="you-save">Standard price</div>
+                <div class="price-now">$749.95</div>
+              </div>
+              <div class="bk-bar-tier is-selected">
+                <div class="bk-badge">MOST POPULAR</div>
+                <div class="radio"></div>
+                <div class="tier-name">Buy 2</div>
+                <div class="you-save">Save 10%</div>
+                <div class="price-now">$1,349.92</div>
+                <span class="price-was">$1,499.90</span>
+              </div>
+              <div class="bk-bar-tier">
+                <div class="bk-badge">BEST VALUE</div>
+                <div class="radio"></div>
+                <div class="tier-name">Buy 3</div>
+                <div class="you-save">Save 20%</div>
+                <div class="price-now">$1,799.88</div>
+                <span class="price-was">$2,249.85</span>
+              </div>
+            </div>
+            <div class="savings-banner">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              You're saving <strong>$149.98</strong> on this order
+            </div>
+            <div class="btn-stack">
+              <div class="atc-solid">Add to cart</div>
+              <div class="atc-outline">Buy it now</div>
             </div>
           </div>
         </div>
@@ -62,61 +102,131 @@
 
     <section id="features" class="wrap">
       <div class="section-head">
-        <span class="eyebrow"><span class="dot"></span>Features</span>
-        <h2>Everything a bundle needs, nothing a theme breaks</h2>
-        <p>Every offer renders through a theme app extension — no Liquid edits, no fragile snippet pasting.</p>
+        <h2>Every way to grow order value</h2>
+        <p>Show bundle offers on the product page. Discounts apply automatically at checkout, no manual codes.</p>
       </div>
-      <div class="grid">
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-          <h3>Quantity breaks</h3>
-          <p>Buy 2, save 10% — Buy 3, save 18%. Tiers show directly above Add to cart and reprice live as shoppers change variants or quantity.</p>
+
+      <div class="feature-row">
+        <div class="feature-copy">
+          <h3>Start simple. Add as much as you need.</h3>
+          <p>Tiers, mix and match variants, gifts and add ons. Turn on only the blocks you want, leave the rest off.</p>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="4" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="13" y="4" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="4" y="13" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.8"/><rect x="13" y="13" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.8"/></svg></div>
-          <h3>Build a Box</h3>
-          <p>Shoppers pick their own mix from a collection, with pricing and progress updating as they add — on its own dedicated page.</p>
+        <div class="feature-visual widget-frame">
+          <div class="dots"><span></span><span></span><span></span></div>
+          <div class="body">
+            <div class="product-row">
+              <div class="product-thumb"></div>
+              <div class="product-info">
+                <h3>Everyday Tote. Canvas</h3>
+                <div class="price">$28.00</div>
+              </div>
+            </div>
+            <div class="bk-bars">
+              <div class="bk-bar"><span class="label">Buy 1</span><span>$28.00</span></div>
+              <div class="bk-bar is-selected"><span class="label">Buy 2</span><span class="save">Save 10%</span></div>
+              <div class="bk-bar"><span class="label">Buy 3</span><span class="save">Save 18%</span></div>
+            </div>
+            <div class="atc">Add to cart</div>
+          </div>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="3.4" stroke="currentColor" stroke-width="1.8"/></svg></div>
-          <h3>Free gift automation</h3>
-          <p>Add a free item past a spend threshold, and Loot keeps it honest — a gift line is trimmed or removed the moment a cart drops below the tier that earned it.</p>
+      </div>
+
+      <div class="feature-row reverse">
+        <div class="feature-copy">
+          <h3>Let shoppers build their own box</h3>
+          <p>Shoppers fill a box with any eligible products on its own page. The more they add, the bigger the discount.</p>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 12a8 8 0 1016 0 8 8 0 00-16 0z" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
-          <h3>Real countdowns</h3>
-          <p>Set a genuine deal end date once — the countdown on the product page always reflects it, nothing resets on refresh.</p>
+        <div class="feature-visual widget-frame">
+          <div class="dots"><span></span><span></span><span></span></div>
+          <div class="body">
+            <div class="box-picker-head"><strong>Your box</strong><span>3 of 4 picked</span></div>
+            <div class="box-tiles">
+              <div class="box-tile"><span class="x">✕</span></div>
+              <div class="box-tile"><span class="x">✕</span></div>
+              <div class="box-tile"><span class="x">✕</span></div>
+              <div class="box-tile empty"></div>
+            </div>
+            <div class="box-progress"><span>Pick 4, save 20%</span><span>3 / 4</span></div>
+            <div class="box-bar"><span style="width: 75%"></span></div>
+            <div class="atc">Add to cart, $58.56</div>
+          </div>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
-          <h3>Mix-and-match variants</h3>
-          <p>A "Buy 3" bar can mean three different colors in one cart line set — shoppers pick a variant per slot, Loot handles the rest.</p>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-copy">
+          <h3>Unlock gifts as the cart grows</h3>
+          <p>Add a free gift at a spend threshold. If a cart drops below it, the gift line is trimmed automatically, so no one gets charged for it by mistake.</p>
         </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-          <h3>Priced at checkout, everywhere</h3>
-          <p>Discounts run on Shopify's own Function engine, so totals match exactly whether a shopper checks out on web, the Shop app, or POS.</p>
+        <div class="feature-visual widget-frame">
+          <div class="dots"><span></span><span></span><span></span></div>
+          <div class="body">
+            <div class="bk-divider">UNLOCK FREE GIFTS</div>
+            <div class="gift-tier-row unlocked">
+              <div><div class="g-label">Nutrition bar</div><div class="g-sub">At 2 items</div></div>
+              <div class="g-status"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Free</div>
+            </div>
+            <div class="gift-tier-row unlocked">
+              <div><div class="g-label">Shipping</div><div class="g-sub">At 2 items</div></div>
+              <div class="g-status"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Free</div>
+            </div>
+            <div class="gift-tier-row">
+              <div><div class="g-label">Travel shaker</div><div class="g-sub">At 3 items</div></div>
+              <div class="g-status">Locked</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature-row reverse">
+        <div class="feature-copy">
+          <h3>Set it up with a live preview</h3>
+          <p>No code. Pick a template, edit any option, and watch the exact product page widget update next to it as you go.</p>
+        </div>
+        <div class="feature-visual widget-frame">
+          <div class="dots"><span></span><span></span><span></span></div>
+          <div class="editor-mock">
+            <div class="panel-a">
+              <div class="row">Products</div>
+              <div class="row active">Settings</div>
+              <div class="row">Style</div>
+              <div class="row">Bar #1</div>
+              <div class="row">Bar #2</div>
+            </div>
+            <div class="panel-b">
+              <div class="label">LIVE PREVIEW</div>
+              <div class="bk-bars">
+                <div class="bk-bar"><span class="label">Buy 1</span><span>$60.00</span></div>
+                <div class="bk-bar is-selected"><span class="label">Buy 2</span><span class="save">Save 10%</span></div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="how-it-works" class="wrap">
-      <div class="section-head">
-        <span class="eyebrow"><span class="dot"></span>Setup</span>
-        <h2>Live on your storefront in minutes</h2>
-      </div>
-      <div class="steps">
-        <div class="step">
-          <h3>Create a deal</h3>
-          <p>Pick quantity breaks or Build a Box, choose products, and set your discount.</p>
+    <section class="wrap">
+      <div class="facts-band">
+        <div class="section-head">
+          <h2>Built the way Shopify expects a bundle app to work</h2>
+          <p>No workarounds, no theme edits, no surprises for merchants or reviewers.</p>
         </div>
-        <div class="step">
-          <h3>Turn on the embed</h3>
-          <p>One click activates the theme app extension — no code, no theme edits.</p>
-        </div>
-        <div class="step">
-          <h3>Watch it convert</h3>
-          <p>The offer shows on your product pages immediately, discounted at checkout automatically.</p>
+        <div class="facts-grid">
+          <div class="fact-card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Priced by Shopify Functions</h3>
+            <p>Discounts run on Shopify's own discount engine, so the total is correct whether a shopper checks out on web, the Shop app or POS.</p>
+          </div>
+          <div class="fact-card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <h3>A real theme app extension</h3>
+            <p>No Liquid edits and nothing to paste into theme files. Turn the embed on, and it's live on the product page.</p>
+          </div>
+          <div class="fact-card">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 12a8 8 0 1016 0 8 8 0 00-16 0z" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+            <h3>Privacy built in</h3>
+            <p>No shopper names, emails or addresses are stored. Mandatory GDPR webhooks are handled from day one.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -124,7 +234,7 @@
     <section class="wrap">
       <div class="cta-band">
         <h2>Ready to see Loot on your store?</h2>
-        <p>Currently in review for the Shopify App Store — reach out and we'll get you set up.</p>
+        <p>Loot is in review for the Shopify App Store. Reach out and we'll get you set up.</p>
         <a class="btn btn-primary" href="mailto:sanlithstudio@gmail.com">Email us</a>
       </div>
     </section>
